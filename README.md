@@ -6,12 +6,12 @@
 
 > I build backend APIs and full-stack products, test where they break, and ship them end-to-end.
 
-Currently working on a fintech planning app (FastAPI, PostgreSQL, Next.js), `k6` load testing, a RAG chatbot over live CMS content, and `n8n` site-audit workflows. Earlier, alongside my MCA, I co-built a multi-tenant exam SaaS and 5+ client websites at Codermates Technologies (pre-venture), and shipped client apps plus 10+ web and mobile MVPs at Hellbent Software.
+Lately I've been working on backend APIs, Next.js frontends, RAG chatbots over CMS data, `n8n` site-audit workflows, and `k6` load testing. Earlier, alongside my MCA, I co-built a multi-tenant exam SaaS and 5+ client websites at CoderMates Technologies, and shipped client apps plus 10+ web and mobile MVPs at Hellbent Software.
 
 ### Core Stack
-- **Languages & Backend:** Python, TypeScript, JavaScript, SQL, Java, Dart · FastAPI, Django, Node.js, Redis, Celery
-- **Frontend & Mobile:** Next.js, React, Tailwind CSS, Flutter, React Native (Expo)
-- **AI, Testing & Infra:** RAG, `k6`, `pytest` · PostgreSQL, MySQL, Supabase, Firebase, Razorpay · Docker, AWS (EC2, S3), Nginx, Linux, GitHub Actions, Sentry, `n8n`
+- **Backend & Testing:** Python, FastAPI, Django, Node.js, TypeScript, JavaScript, SQL, Redis, Celery, `k6`, `pytest`
+- **AI & Automation:** RAG, LLMs, Prompt Engineering, AI Agents & Orchestration, Vector Databases, `n8n`, Workflow Automation
+- **Frontend, Mobile & Infra:** Next.js, React, Tailwind CSS, Flutter, React Native (Expo) · PostgreSQL, MySQL, Supabase, Firebase, Razorpay · Docker, AWS (EC2, S3), Nginx, Linux, GitHub Actions, Sentry
 
 ### Research & Certifications
 - **IEEE ICNDIA 2026** (Sep 2026): Co-authored *"AI Algorithmic Interview: A Mixed-Methods Audit of Technical, Ethical, and Usability Challenges in India"* · ISBN `979-8-3195-2956-5` <!-- Add DOI when ready: | [IEEE Xplore](YOUR_DOI_URL) --> (pairs with [InterviewIQ](https://github.com/Umesh49/InterviewIQ))
